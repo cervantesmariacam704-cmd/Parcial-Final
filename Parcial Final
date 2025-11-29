@@ -1,0 +1,31 @@
+def numero_valido(n):
+ if len(n) !=4
+   return False
+ if "0" in n:
+   return False
+ if len(set(n)) !=4:
+   return False 
+ return True
+while True: 
+ codigo= int(input("Jugador 1, ingrese un número de 4 dígitos (Sin ceros y sin repetir digitos):"))
+ if numero_valido(codigo):
+  break 
+ else:
+  print("Número no valido, intente otra vez")
+while True:
+ intento=int(input("Jugador 2, adivine el numero de 4 digitos del jugador 1:"))
+ if numero_valido(intento):
+  break 
+ else:
+  print("Número no valido, intente otra vez y recuerde 4 digitos sin repetir y sin ceros")
+picas = 0
+fijas = 0
+for i in range (4):
+ if intento[i]==codigo[i]:
+  fijas= fijas+1
+ elif intento [i] in codigo:
+  picas=picas+1
+print("Picas:",picas,"Fijas:",fijas)
+if fijas==4:
+ print("Adivinaste el numero del jugador 1")
+ break
